@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಪಶು-ಆಹಾರ</string>
+    <string name="splash_subtitle">ಆರೋಗ್ಯಕರ ಪಶುಗಳಿಗೆ ಸ್ಮಾರ್ಟ್ ಮೇವು</string>
+    <string name="back">ಹಿಂದೆ</string>
+
+    <string name="language_selection">ಭಾಷೆ ಆಯ್ಕೆ</string>
+    <string name="choose_language">ಭಾಷೆ ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="choose_language_subtitle">ಆಪ್ ಬಳಸಲು ನಿಮಗೆ ಬೇಕಾದ ಭಾಷೆಯನ್ನು ಆರಿಸಿ.</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="english">ಇಂಗ್ಲಿಷ್</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="language_native_english">English</string>
+    <string name="language_native_kannada">ಕನ್ನಡ</string>
+    <string name="english_short">English</string>
+    <string name="kannada_short">ಕನ್ನಡ</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="language_settings_subtitle">ಯಾವಾಗ ಬೇಕಾದರೂ ಆಪ್ ಭಾಷೆ ಬದಲಿಸಬಹುದು. ಪರದೆ ತಕ್ಷಣ ಬದಲಾಗುತ್ತದೆ.</string>
+    <string name="edit_profile">ವಿವರ ಬದಲಿಸಿ</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="otp_verification">OTP ಪರಿಶೀಲನೆ</string>
+    <string name="farmer_profile_setup">ರೈತರ ಮೂಲ ವಿವರ</string>
+    <string name="login_welcome">ನಮಸ್ಕಾರ. ಮೇವು ಯೋಜನೆಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಉಳಿಸಲು ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಲಾಗಿನ್ ಮಾಡಿ.</string>
+    <string name="enter_phone">ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ</string>
+    <string name="phone_number">ಮೊಬೈಲ್ ಸಂಖ್ಯೆ</string>
+    <string name="send_otp">OTP ಕಳುಹಿಸಿ</string>
+    <string name="continue_as_guest">ಅತಿಥಿಯಾಗಿ ಮುಂದುವರಿಸಿ</string>
+    <string name="guest_login_success">ಅತಿಥಿ ಮೋಡ್ ಪ್ರಾರಂಭವಾಗಿದೆ</string>
+    <string name="offline_support">ಆಫ್‌ಲೈನ್ ಸಹಾಯ</string>
+    <string name="offline_support_desc">ಉಳಿಸಿದ ಯೋಜನೆಗಳು ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದಾಗಲೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ.</string>
+    <string name="low_feed_cost">ಕಡಿಮೆ ಮೇವು ಖರ್ಚು</string>
+    <string name="low_feed_cost_desc">ಸ್ಥಳೀಯ ಧಾನ್ಯಗಳಿಂದ ದಿನದ ಖರ್ಚು ಕಡಿಮೆ ಮಾಡಿ.</string>
+    <string name="veterinary_guidance">ಪಶು ವೈದ್ಯರ ಮಾರ್ಗದರ್ಶನ</string>
+    <string name="veterinary_guidance_desc">ಸರಳ ಆರೋಗ್ಯ ಮತ್ತು ಮೇವು ಸಲಹೆಗಳು.</string>
+    <string name="otp_sent">OTP ಯಶಸ್ವಿಯಾಗಿ ಕಳುಹಿಸಲಾಗಿದೆ</string>
+    <string name="otp_sent_to">%1$s ಗೆ ಬಂದ 6 ಅಂಕಿಯ OTP ನಮೂದಿಸಿ</string>
+    <string name="verify_otp">OTP ಪರಿಶೀಲಿಸಿ</string>
+    <string name="resend_otp">OTP ಮತ್ತೆ ಕಳುಹಿಸಿ</string>
+    <string name="resend_in">%1$d ಸೆ ನಂತರ OTP ಮತ್ತೆ ಕಳುಹಿಸಿ</string>
+    <string name="login_success">ಲಾಗಿನ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
+    <string name="profile_setup_subtitle">ವರದಿ ಮತ್ತು ಸಲಹೆಗಳು ನಿಮಗೆ ಸರಿಯಾಗಿ ಬರಲು ಕೆಲವು ಮೂಲ ವಿವರಗಳನ್ನು ಸೇರಿಸಿ.</string>
+    <string name="farmer_name">ರೈತರ ಹೆಸರು</string>
+    <string name="village_name">ಗ್ರಾಮದ ಹೆಸರು</string>
+    <string name="preferred_language">ಇಷ್ಟದ ಭಾಷೆ</string>
+    <string name="finish_setup">ಪೂರ್ಣಗೊಳಿಸಿ</string>
+    <string name="error_phone_number">ಸರಿಯಾದ 10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ</string>
+    <string name="error_otp">6 ಅಂಕಿಯ OTP ನಮೂದಿಸಿ</string>
+    <string name="error_otp_session">ದಯವಿಟ್ಟು OTP ಮತ್ತೆ ಕೇಳಿ</string>
+    <string name="error_farmer_name">ರೈತರ ಹೆಸರು ನಮೂದಿಸಿ</string>
+    <string name="error_village_name">ಗ್ರಾಮದ ಹೆಸರು ನಮೂದಿಸಿ</string>
+    <string name="error_login_required">ದಯವಿಟ್ಟು ಮತ್ತೆ ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="error_firebase_not_configured">Firebase ಇನ್ನೂ ಸೆಟ್ ಆಗಿಲ್ಲ. Phone OTP ಗಾಗಿ google-services.json ಸೇರಿಸಿ.</string>
+
+    <string name="cow_profile">ಹಸುವಿನ ವಿವರ</string>
+    <string name="feed_recipe">ಮೇವು ಮಿಶ್ರಣ</string>
+    <string name="cost_tracker">ಖರ್ಚು ಲೆಕ್ಕ</string>
+    <string name="veterinary_tips">ಪಶು ವೈದ್ಯರ ಸಲಹೆ</string>
+    <string name="saved_reports">ಉಳಿಸಿದ ವರದಿ</string>
+
+    <string name="home_greeting">ನಮಸ್ಕಾರ ರೈತರೆ</string>
+    <string name="home_intro">ಸ್ಥಳೀಯ ಪದಾರ್ಥಗಳಿಂದ ಸಮತೋಲನ ಮೇವು ಮಿಶ್ರಣ ತಯಾರಿಸಿ.</string>
+    <string name="home_cow_profile_subtitle">ಜಾತಿ, ವಯಸ್ಸು, ತೂಕ ಮತ್ತು ಹಾಲಿನ ಗುರಿ</string>
+    <string name="home_feed_recipe_subtitle">ಕಡಿಮೆ ಖರ್ಚಿನ ಸಮತೋಲನ ಮೇವು ಮಿಶ್ರಣ</string>
+    <string name="home_cost_tracker_subtitle">ಮನೆಯ ಮೇವು ಮತ್ತು ಮಾರುಕಟ್ಟೆ ಮೇವು ಖರ್ಚು ಹೋಲಿಕೆ</string>
+    <string name="home_veterinary_tips_subtitle">ಆರೋಗ್ಯ, ಸ್ವಚ್ಛತೆ ಮತ್ತು ಮೇವು ಸಂಗ್ರಹ ಸಲಹೆಗಳು</string>
+    <string name="home_saved_reports_subtitle">ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದಾಗಲೂ ಉಳಿಸಿದ ವರದಿಗಳು</string>
+
+    <string name="cow_details">ಹಸುವಿನ ಮಾಹಿತಿ</string>
+    <string name="cow_details_subtitle">ಈ ವಿವರಗಳಿಂದ ಮೇವು ಪ್ರಮಾಣ, ಪ್ರೋಟೀನ್, ಶಕ್ತಿ ಮತ್ತು ಖರ್ಚು ಲೆಕ್ಕ ಹಾಕಲಾಗುತ್ತದೆ.</string>
+    <string name="cow_breed">ಹಸುವಿನ ಜಾತಿ</string>
+    <string name="age">ವಯಸ್ಸು</string>
+    <string name="cow_weight">ಹಸುವಿನ ತೂಕ</string>
+    <string name="current_milk_yield">ಈಗಿನ ಹಾಲು</string>
+    <string name="milk_yield_target">ಹಾಲಿನ ಗುರಿ</string>
+    <string name="save_profile">ವಿವರ ಉಳಿಸಿ</string>
+    <string name="profile_saved">ಹಸುವಿನ ವಿವರ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="years">ವರ್ಷ</string>
+    <string name="kg">ಕೆಜಿ</string>
+    <string name="litre_per_day">ಲೀ/ದಿನ</string>
+    <string name="breed_jersey">ಜೆರ್ಸಿ</string>
+    <string name="breed_desi">ದೇಶಿ</string>
+    <string name="breed_hf">ಎಚ್‌ಎಫ್</string>
+    <string name="error_age">ವಯಸ್ಸು 1 ರಿಂದ 25 ವರ್ಷದೊಳಗೆ ನಮೂದಿಸಿ</string>
+    <string name="error_weight">ತೂಕ 120 ರಿಂದ 900 ಕೆಜಿ ಒಳಗೆ ನಮೂದಿಸಿ</string>
+    <string name="error_current_milk">ಈಗಿನ ಹಾಲು 0 ರಿಂದ 40 ಲೀಟರ್ ಒಳಗೆ ನಮೂದಿಸಿ</string>
+    <string name="error_target_milk">ಹಾಲಿನ ಗುರಿ 1 ರಿಂದ 45 ಲೀಟರ್ ಒಳಗೆ ನಮೂದಿಸಿ</string>
+
+    <string name="ai_recommendation">AI ಸಲಹೆ</string>
+    <string name="ai_recommendation_ready">%1$s ಹಸುವಿಗೆ, %2$.1f ಲೀ/ದಿನ ಗುರಿಗೆ ಪ್ರೋಟೀನ್ ಅನ್ನು ನಿಧಾನವಾಗಿ ಹೆಚ್ಚಿಸಿ.</string>
+    <string name="ai_recommendation_empty">ಮೊದಲು ಹಸುವಿನ ವಿವರ ಸೇರಿಸಿ. ನಂತರ ಸರಿಯಾದ ಮೇವು ಸಲಹೆ ಸಿಗುತ್ತದೆ.</string>
+    <string name="generate">ತಯಾರಿಸಿ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="protein">ಪ್ರೋಟೀನ್</string>
+    <string name="energy">ಶಕ್ತಿ</string>
+    <string name="daily_cost">ದಿನದ ಖರ್ಚು</string>
+    <string name="rupees_amount">ರೂ %1$.1f</string>
+    <string name="kg_amount">%1$.1f ಕೆಜಿ</string>
+    <string name="nutrition_line">ಪ್ರೋಟೀನ್ %1$.1f%% | ಶಕ್ತಿ %2$.1f%%</string>
+    <string name="feed_plan_saved">ಮೇವು ಯೋಜನೆ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ ಮತ್ತು Firebase sync ಗೆ ಕಾಯುತ್ತಿದೆ</string>
+    <string name="ingredient_maize">ಮೆಕ್ಕೆಜೋಳ</string>
+    <string name="ingredient_cottonseed_cake">ಹತ್ತಿ ಬೀಜದ ಪಿಂಡಿ</string>
+    <string name="ingredient_dry_fodder">ಒಣ ಮೇವು</string>
+    <string name="ingredient_mineral_mix">ಖನಿಜ ಮಿಶ್ರಣ</string>
+    <string name="recommendation_high_yield">ಹೆಚ್ಚು ಹಾಲಿನ ಯೋಜನೆ: ಗಟ್ಟಿಮೇವುವನ್ನು ಎರಡು ಊಟಗಳಲ್ಲಿ ನೀಡಿ, ದಿನಪೂರ್ತಿ ಶುದ್ಧ ನೀರು ಇರಲಿ.</string>
+    <string name="recommendation_balanced_growth">ಸಮತೋಲನ ಯೋಜನೆ: ಪ್ರೋಟೀನ್ ಅನ್ನು ನಿಧಾನವಾಗಿ ಹೆಚ್ಚಿಸಿ, ಮೂರು ದಿನ ಜೀರ್ಣಕ್ರಿಯೆ ಗಮನಿಸಿ.</string>
+    <string name="recommendation_maintenance">ಸಾಮಾನ್ಯ ಯೋಜನೆ: ಮೇವು ಗುಣಮಟ್ಟ ಚೆನ್ನಾಗಿ ಇಡಿ, ಅಚಾನಕ್ ಮೇವು ಬದಲಿಸಬೇಡಿ.</string>
+
+    <string name="savings_overview">ಉಳಿತಾಯ ವಿವರ</string>
+    <string name="savings_overview_subtitle">ಮೊದಲು ಮೇವು ಮಿಶ್ರಣ ತಯಾರಿಸಿ, ನಂತರ ಮಾರುಕಟ್ಟೆ ಮೇವು ಖರ್ಚಿನೊಂದಿಗೆ ಹೋಲಿಸಿ.</string>
+    <string name="per_day">ದಿನಕ್ಕೆ</string>
+    <string name="per_month">ತಿಂಗಳಿಗೆ</string>
+    <string name="homemade_vs_market">ಮನೆಯ ಮೇವು vs ಮಾರುಕಟ್ಟೆ</string>
+    <string name="feed_cost">ಮೇವು ಖರ್ಚು</string>
+    <string name="savings">ಉಳಿತಾಯ</string>
+    <string name="daily_split">ದಿನದ ಹಂಚಿಕೆ</string>
+
+    <string name="tip_hygiene_title">ಸ್ವಚ್ಛತೆ ಸಲಹೆ</string>
+    <string name="tip_hygiene_body">ಗೋಶಾಲೆಯ ನೆಲವನ್ನು ಪ್ರತಿದಿನ ಸ್ವಚ್ಛಗೊಳಿಸಿ, ಮೇವು ಪಾತ್ರೆ ಒಣವಾಗಿರಲಿ, ಅಸ್ವಸ್ಥ ಹಸುವನ್ನು ಬೇರೆ ಇಡಿ.</string>
+    <string name="tip_storage_title">ಮೇವು ಸಂಗ್ರಹ ಸಲಹೆ</string>
+    <string name="tip_storage_body">ಒಣ ಮೇವುವನ್ನು ನೆಲಕ್ಕಿಂತ ಎತ್ತರದಲ್ಲಿ ಇಡಿ, ಹತ್ತಿ ಬೀಜದ ಪಿಂಡಿಗೆ ತೇವ ಬಾರದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.</string>
+    <string name="tip_water_title">ನೀರು ಕುಡಿಯುವ ಸಲಹೆ</string>
+    <string name="tip_water_body">ಪ್ರತಿ ದೊಡ್ಡ ಹಸುವಿಗೆ ದಿನಕ್ಕೆ 50-80 ಲೀಟರ್ ಶುದ್ಧ ನೀರು ನೀಡಿ. ಬೇಸಿಗೆ ಮತ್ತು ಹೆಚ್ಚು ಹಾಲಿನ ಸಮಯದಲ್ಲಿ ಇನ್ನಷ್ಟು ಬೇಕಾಗಬಹುದು.</string>
+    <string name="tip_vaccination_title">ಲಸಿಕೆ ನೆನಪು</string>
+    <string name="tip_vaccination_body">FMD, HS ಮತ್ತು BQ ಲಸಿಕೆ ದಾಖಲೆಗಳನ್ನು ನಿಮ್ಮ ಪಶು ವೈದ್ಯರ ಜೊತೆ ನಿರ್ವಹಿಸಿ.</string>
+
+    <string name="no_saved_reports">ಇನ್ನೂ ವರದಿ ಉಳಿಸಿಲ್ಲ</string>
+    <string name="no_saved_reports_subtitle">ಮೇವು ಯೋಜನೆ ತಯಾರಿಸಿ ಉಳಿಸಿದರೆ, ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದಾಗಲೂ ನೋಡಬಹುದು.</string>
+    <string name="report_title">%1$s | %2$.1f ಲೀ ಗುರಿ</string>
+    <string name="synced">ಸಿಂಕ್ ಆಗಿದೆ</string>
+    <string name="offline">ಆಫ್‌ಲೈನ್</string>
+    <string name="delete_report">ವರದಿ ಅಳಿಸಿ</string>
+    <string name="saved_report_nutrition">ಪ್ರೋಟೀನ್ %1$.1f%% | ಶಕ್ತಿ %2$.1f%% | ರೂ %3$.1f/ದಿನ</string>
+</resources>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pashu-Aahar</string>
+    <string name="splash_subtitle">Smart Feed for Healthy Cattle</string>
+    <string name="back">Back</string>
+
+    <string name="language_selection">Language Selection</string>
+    <string name="choose_language">Choose Language</string>
+    <string name="choose_language_subtitle">Select the language you want to use in the app.</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="kannada">Kannada</string>
+    <string name="language_native_english">English</string>
+    <string name="language_native_kannada">Kannada</string>
+    <string name="english_short">English</string>
+    <string name="kannada_short">ಕನ್ನಡ</string>
+    <string name="settings">Settings</string>
+    <string name="language_settings_subtitle">Change the app language anytime. The screen updates immediately.</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout">Logout</string>
+
+    <string name="login">Login</string>
+    <string name="otp_verification">OTP Verification</string>
+    <string name="farmer_profile_setup">Farmer Profile Setup</string>
+    <string name="login_welcome">Welcome. Login with your mobile number to save feed plans safely.</string>
+    <string name="enter_phone">Enter mobile number</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+    <string name="guest_login_success">Guest mode started</string>
+    <string name="offline_support">Offline Support</string>
+    <string name="offline_support_desc">Saved plans work without internet.</string>
+    <string name="low_feed_cost">Low Feed Cost</string>
+    <string name="low_feed_cost_desc">Use local grains to reduce daily cost.</string>
+    <string name="veterinary_guidance">Veterinary Guidance</string>
+    <string name="veterinary_guidance_desc">Simple health and feeding tips.</string>
+    <string name="otp_sent">OTP sent successfully</string>
+    <string name="otp_sent_to">Enter the 6-digit OTP sent to %1$s</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="resend_otp">Resend OTP</string>
+    <string name="resend_in">Resend OTP in %1$d s</string>
+    <string name="login_success">Login successful</string>
+    <string name="profile_setup_subtitle">Add a few basic details so reports and recommendations stay personal.</string>
+    <string name="farmer_name">Farmer Name</string>
+    <string name="village_name">Village Name</string>
+    <string name="preferred_language">Preferred Language</string>
+    <string name="finish_setup">Finish Setup</string>
+    <string name="error_phone_number">Enter a valid 10-digit mobile number</string>
+    <string name="error_otp">Enter the 6-digit OTP</string>
+    <string name="error_otp_session">Please request OTP again</string>
+    <string name="error_farmer_name">Enter farmer name</string>
+    <string name="error_village_name">Enter village name</string>
+    <string name="error_login_required">Please login again</string>
+    <string name="error_firebase_not_configured">Firebase is not configured yet. Add google-services.json to enable phone OTP.</string>
+
+    <string name="cow_profile">Cow Profile</string>
+    <string name="feed_recipe">Feed Recipe</string>
+    <string name="cost_tracker">Cost Tracker</string>
+    <string name="veterinary_tips">Veterinary Tips</string>
+    <string name="saved_reports">Saved Reports</string>
+
+    <string name="home_greeting">Namaste, farmer</string>
+    <string name="home_intro">Create balanced cattle feed plans with practical local ingredients.</string>
+    <string name="home_cow_profile_subtitle">Breed, age, weight, and milk target</string>
+    <string name="home_feed_recipe_subtitle">Low-cost balanced recipe from local feed</string>
+    <string name="home_cost_tracker_subtitle">Compare homemade and market feed costs</string>
+    <string name="home_veterinary_tips_subtitle">Daily health and farm hygiene guidance</string>
+    <string name="home_saved_reports_subtitle">Offline Room database feed reports</string>
+
+    <string name="cow_details">Cow details</string>
+    <string name="cow_details_subtitle">These values drive recipe quantity, protein, energy, and estimated cost.</string>
+    <string name="cow_breed">Cow Breed</string>
+    <string name="age">Age</string>
+    <string name="cow_weight">Cow Weight</string>
+    <string name="current_milk_yield">Current Milk Yield</string>
+    <string name="milk_yield_target">Milk Yield Target</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="profile_saved">Cow profile saved</string>
+    <string name="years">years</string>
+    <string name="kg">kg</string>
+    <string name="litre_per_day">L/day</string>
+    <string name="breed_jersey">Jersey</string>
+    <string name="breed_desi">Desi</string>
+    <string name="breed_hf">HF</string>
+    <string name="error_age">Enter age between 1 and 25 years</string>
+    <string name="error_weight">Enter weight between 120 and 900 kg</string>
+    <string name="error_current_milk">Enter current yield from 0 to 40 L</string>
+    <string name="error_target_milk">Enter target yield from 1 to 45 L</string>
+
+    <string name="ai_recommendation">Dummy AI Recommendation</string>
+    <string name="ai_recommendation_ready">For %1$s, increase protein gradually when moving toward %2$.1f L/day.</string>
+    <string name="ai_recommendation_empty">Add a cow profile first to receive a tailored feeding recommendation.</string>
+    <string name="generate">Generate</string>
+    <string name="save">Save</string>
+    <string name="protein">Protein</string>
+    <string name="energy">Energy</string>
+    <string name="daily_cost">Daily Cost</string>
+    <string name="rupees_amount">Rs %1$.1f</string>
+    <string name="kg_amount">%1$.1f kg</string>
+    <string name="nutrition_line">Protein %1$.1f%% | Energy %2$.1f%%</string>
+    <string name="feed_plan_saved">Feed plan saved offline and queued for Firebase sync</string>
+    <string name="ingredient_maize">Maize</string>
+    <string name="ingredient_cottonseed_cake">Cottonseed Cake</string>
+    <string name="ingredient_dry_fodder">Dry Fodder</string>
+    <string name="ingredient_mineral_mix">Mineral Mix</string>
+    <string name="recommendation_high_yield">High-yield plan: split concentrate into two meals and keep clean water available all day.</string>
+    <string name="recommendation_balanced_growth">Balanced growth plan: increase protein slowly and watch digestion for three days.</string>
+    <string name="recommendation_maintenance">Maintenance plan: keep fodder quality high and avoid sudden feed changes.</string>
+
+    <string name="savings_overview">Savings overview</string>
+    <string name="savings_overview_subtitle">Generate a feed recipe first to compare it against estimated market feed cost.</string>
+    <string name="per_day">Per Day</string>
+    <string name="per_month">Per Month</string>
+    <string name="homemade_vs_market">Homemade vs Market</string>
+    <string name="feed_cost">Feed cost</string>
+    <string name="savings">Savings</string>
+    <string name="daily_split">Daily split</string>
+
+    <string name="tip_hygiene_title">Hygiene tips</string>
+    <string name="tip_hygiene_body">Clean the shed floor daily, keep feed troughs dry, and isolate sick animals early.</string>
+    <string name="tip_storage_title">Fodder storage tips</string>
+    <string name="tip_storage_body">Store dry fodder above floor level and protect cottonseed cake from moisture.</string>
+    <string name="tip_water_title">Water intake tips</string>
+    <string name="tip_water_body">Provide 50-80 litres of clean water per adult cow, more during summer and high lactation.</string>
+    <string name="tip_vaccination_title">Vaccination reminders</string>
+    <string name="tip_vaccination_body">Maintain FMD, HS, and BQ vaccination records with your local veterinarian.</string>
+
+    <string name="no_saved_reports">No saved reports yet</string>
+    <string name="no_saved_reports_subtitle">Generate and save a feed plan to keep it available offline.</string>
+    <string name="report_title">%1$s | %2$.1f L target</string>
+    <string name="synced">Synced</string>
+    <string name="offline">Offline</string>
+    <string name="delete_report">Delete report</string>
+    <string name="saved_report_nutrition">Protein %1$.1f%% | Energy %2$.1f%% | Rs %3$.1f/day</string>
+</resources>
